@@ -2,20 +2,96 @@
 <head>
   <title>Broadway Stunt Casting</title>
   <meta charset = "UTF-8">
-  <meta name = "viewport" content ="width=device-width, initial-scale=1.0"> 
- 
+  <meta name = "viewport" content ="width=device-width, initial-scale=1.0">
   <style>
    
     html {
-      background-color:#f0dae5;
-      color:#693a51;
+      background-color:#520404;
+      color:#f1d6e2;
+    }
+    #content {
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    #article p {
+      white-space: pre-wrap;
+    }
+    #heading {
+      text-align: center;
+    }
+    #heading h1 {
+      font-size: 50px;
+    }
+    #stars {
+      position:absolute;
+      left: 0;
+      width: 100%;
+      color: rgb(244, 244, 171);
+      z-index: -10;
+    }
+    #stars svg {
+      position:absolute;
+    }
+    #star1 {
+      height:12vw;
+      width: 12vw;
+    }
+    #star2 {
+      height:12vw;
+      width: 12vw;
+      right: 0px;
+    }
+    #star3 {
+      height:8vw;
+      width: 8vw;
+      left: 12vw;
+      transform: rotate(-50deg);
+    }
+    #star4 {
+      height:8vw;
+      width: 8vw;
+      right: 12vw;
+      transform: rotate(50deg);
     }
   </style>
 </head>
 <body>
-  <h1 style="text-align:center;">Broadway Stunt Casting</h1>
-  <p style="text-align:center;">Article</p>
-  
+  <div id="stars">
+    <!-- Star svg -->
+    <svg id="star1" xmlns="http://w3.org" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+      <path d="M12 2.25l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.15l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.25z" />
+    </svg>
+    <svg id="star2"  xmlns="http://w3.org" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+      <path d="M12 2.25l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.15l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.25z" />
+    </svg>
+    <svg id="star3"  xmlns="http://w3.org" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+      <path d="M12 2.25l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.15l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.25z" />
+    </svg>
+    <svg id="star4"  xmlns="http://w3.org" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+      <path d="M12 2.25l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.15l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.25z" />
+    </svg>
+  </div>
+<div id="content">
+  <div id="heading">
+    <h1>Broadway Stunt Casting</h1>
+    <p>Article</p>
+  </div>
+  <div id="article">
+
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin bibendum ultrices neque in imperdiet. Aenean id velit finibus, rhoncus est eget, rhoncus mi. Fusce nec pulvinar sapien. Donec ut pulvinar lorem. Integer mattis, tortor id rhoncus molestie, velit massa gravida quam, at laoreet elit ligula ac mi. Vivamus ac justo quis arcu convallis auctor vitae ac ipsum. Aenean id eros quam. Praesent a tellus vel sem lobortis interdum id in neque. Nullam finibus, nibh sit amet bibendum mattis, neque urna tincidunt dolor, in venenatis ante tortor a justo. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vivamus arcu diam, congue volutpat cursus at, vestibulum in dolor. Maecenas odio nisi, fermentum sit amet ipsum in, sodales mollis metus.
+     
+      Aliquam erat volutpat. Ut luctus tempus libero vitae accumsan. Nam in quam vitae lorem commodo ultrices. Nulla mattis gravida velit eget posuere. Nullam ultricies gravida vestibulum. Duis accumsan aliquam risus sed posuere. Duis gravida augue ac suscipit vehicula. Duis porttitor nisl vitae sem ultrices sollicitudin. Ut sodales purus mi, sed convallis lorem consectetur quis. Etiam lobortis dui ut ex semper, bibendum lacinia urna cursus. Vestibulum non hendrerit dolor, id sagittis nisi.
+     
+      Nunc id eros mollis, consequat orci eget, semper arcu. Nulla facilisi. Maecenas fermentum euismod magna et varius. Nulla facilisi. Morbi augue ante, pulvinar non mi ac, sodales vestibulum eros. Donec blandit maximus augue et tincidunt. Suspendisse hendrerit pellentesque justo, ut malesuada tellus fermentum a. Maecenas luctus semper nisi in molestie. Suspendisse vitae erat eu tortor gravida hendrerit. Duis sed odio at eros faucibus scelerisque. Suspendisse eget euismod quam, ut consectetur libero. Vestibulum facilisis purus arcu, vel consequat tortor mollis id. Nullam rhoncus mollis sollicitudin.
+     
+      Nunc convallis nulla vel augue tincidunt, quis rhoncus velit euismod. In libero odio, interdum et mi volutpat, pulvinar condimentum velit. Nam quis ex consectetur, sodales ligula sed, pharetra ex. Aliquam pretium fringilla est. Nulla eu dictum mi. Nulla facilisi. Aenean rhoncus dapibus erat sed fermentum. In nec massa orci.
+     
+      Curabitur lorem nunc, convallis eu mollis nec, bibendum ut elit. Nunc justo nibh, pretium vitae bibendum a, scelerisque vitae tortor. Curabitur eget tristique diam, non porta dolor. Donec sit amet odio sed nisi vehicula porttitor sed eget tortor. Phasellus quis lectus ornare, elementum purus vel, venenatis justo. Quisque id metus diam. Nam in metus convallis mauris auctor tempor eu ut sem. Aliquam erat volutpat. In hac habitasse platea dictumst. Phasellus eget diam convallis, sollicitudin ligula eu, vulputate ipsum. Aenean quis finibus lectus. Curabitur sollicitudin rutrum orci, quis dignissim lorem feugiat at. Pellentesque mauris lacus, eleifend eu est in, ultricies consequat leo. Cras convallis quam vitae lacus commodo molestie.
+    </p>
+  </div>
+  </div>
   <script>
 
   </script>
