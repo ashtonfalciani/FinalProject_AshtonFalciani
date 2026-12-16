@@ -204,7 +204,20 @@ There is no shortage of talent waiting for its chance to shine, and Broadway sho
   </div>
   </div>
   <script>
-
+  <script>
+    const commentStacks = document.querySelectorAll('.comment-stack');
+    const stackObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          stackObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    commentStacks.forEach(stack => stackObserver.observe(stack));
+  </script>
+</body>
+</html>
   </script>
 </body>
 </html>
