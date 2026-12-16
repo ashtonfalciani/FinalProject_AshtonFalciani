@@ -71,6 +71,31 @@
  #article a {
   color: #f1d6e2;
 } 
+.comment-stack {
+  max-width: 500px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.comment-stack img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  opacity: 0;
+  transform: scale(0.8) translateY(20px);
+  transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.comment-stack.visible img {
+  opacity: 1;
+  transform: none;
+}
+.comment-stack.visible img:nth-child(2) { transition-delay: 0.4s; }
+.comment-stack.visible img:nth-child(3) { transition-delay: 0.8s; }
+.comment-stack.visible img:nth-child(4) { transition-delay: 1.2s; }
+.comment-stack.visible img:nth-child(5) { transition-delay: 1.6s; }
+.comment-stack.visible img:nth-child(6) { transition-delay: 2s; }
+.comment-stack.visible img:nth-child(7) { transition-delay: 2.4s; }  
   </style>
 </head>  
   </style>
